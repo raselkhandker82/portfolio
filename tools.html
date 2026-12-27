@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Online Tools — Wallpaper Cropper, Image Compressor, Ringtone Maker | Md Rasel Mia</title>
+<meta name="description" content="Free browser tools by Md Rasel Mia: crop wallpapers to 1620x2880 for Zedge and phones, compress images to smaller JPG files, and trim audio into 30-second ringtones. No upload, no sign-up — files never leave your browser.">
+<meta name="robots" content="index, follow">
+<style>
+  :root{--bg:#0e1512;--card:#16211b;--line:#26362c;--text:#eef6f1;--muted:#a8beb4;--gold:#e8b44a;--gold2:#d99a26}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  header,main,footer{max-width:880px;margin:0 auto;padding:24px 20px}
+  header{text-align:center;padding-top:48px}
+  h1{font-size:2rem;margin:0 0 8px}
+  h1 span{color:var(--gold)}
+  .sub{color:var(--muted);max-width:620px;margin:0 auto}
+  nav{margin-top:18px}
+  nav a{color:var(--gold);text-decoration:none;margin:0 10px;font-weight:600}
+  nav a:hover{text-decoration:underline}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:24px 0}
+  h2{margin-top:0;font-size:1.35rem}
+  h2 span{color:var(--gold)}
+  .how{color:var(--muted);font-size:.95rem}
+  label{display:block;margin:14px 0 6px;font-weight:600;font-size:.95rem}
+  input[type=file]{width:100%;padding:10px;border:1px dashed var(--line);border-radius:10px;background:#0e1512;color:var(--text)}
+  input[type=range]{width:100%;accent-color:var(--gold)}
+  button{background:linear-gradient(180deg,var(--gold),var(--gold2));color:#1a1405;border:0;border-radius:10px;padding:12px 22px;font-weight:700;font-size:1rem;cursor:pointer;margin-top:16px}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  button.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+  canvas.preview{display:block;max-width:270px;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;border:1px solid var(--line);margin:14px auto;touch-action:none;cursor:grab;background:#000}
+  .row{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+  .stat{background:#0e1512;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.95rem}
+  .stat b{color:var(--gold)}
+  .note{font-size:.9rem;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:.9rem;padding-bottom:48px}
+  footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Free Online <span>Tools</span></h1>
+  <p class="sub">Simple tools by Md Rasel Mia, Bangladesh — made for wallpaper creators, designers and phone users. No sign-up, no upload: every file is processed inside your own browser and never leaves your device.</p>
+  <nav>
+    <a href="index.html">Portfolio Home</a>
+    <a href="services.html">Services</a>
+    <a href="https://earlytoearning.blogspot.com/">Blog</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. Wallpaper Cropper -->
+  <section id="wallpaper-cropper">
+    <h2>1. Wallpaper Cropper — <span>1620 × 2880</span></h2>
+    <p class="how">How to use: choose an image, drag it to position the crop, use the zoom slider, then download a JPG at exactly 1620×2880 — the size Zedge and most phones want for wallpapers.</p>
+    <label for="cropFile">Choose image</label>
+    <input type="file" id="cropFile" accept="image/*">
+    <canvas id="cropCanvas" class="preview" width="270" height="480"></canvas>
+    <label for="cropZoom">Zoom</label>
+    <input type="range" id="cropZoom" min="100" max="300" value="100">
+    <button id="cropDownload" disabled>Download 1620×2880 JPG</button>
+    <p class="note">Tip: start from an image at least 1620 pixels wide for the sharpest result.</p>
+  </section>
+
+  <!-- 2. Image Compressor -->
+  <section id="image-compressor">
+    <h2>2. Image Compressor — <span>Smaller JPG</span></h2>
+    <p class="how">How to use: choose an image, move the quality slider, and compare the file size before and after. Lower quality means a smaller file. Then download the compressed JPG.</p>
+    <label for="compFile">Choose image</label>
+    <input type="file" id="compFile" accept="image/*">
+    <label for="compQuality">Quality: <span id="compQualityVal">75</span>%</label>
+    <input type="range" id="compQuality" min="10" max="95" value="75">
+    <div class="row" style="margin-top:14px">
+      <div class="stat">Before: <b id="compBefore">—</b></div>
+      <div class="stat">After: <b id="compAfter">—</b></div>
+      <div class="stat">Saved: <b id="compSaved">—</b></div>
+    </div>
+    <button id="compDownload" disabled>Download Compressed JPG</button>
+  </section>
+
+  <!-- 3. Ringtone Maker -->
+  <section id="ringtone-maker">
+    <h2>3. Ringtone Maker — <span>Trim to 30 Seconds</span></h2>
+    <p class="how">How to use: choose an audio file you own, pick where the ringtone starts and how long it runs (maximum 30 seconds, the Zedge ringtone limit), preview it, then download. The download is a WAV file, which phones accept as a ringtone; convert to MP3 if a site asks for MP3 only.</p>
+    <label for="ringFile">Choose audio</label>
+    <input type="file" id="ringFile" accept="audio/*">
+    <div class="row" style="margin-top:14px">
+      <div class="stat">Track length: <b id="ringDuration">—</b></div>
+    </div>
+    <label for="ringStart">Start at: <span id="ringStartVal">0.0</span>s</label>
+    <input type="range" id="ringStart" min="0" max="0" step="0.1" value="0">
+    <label for="ringLength">Length: <span id="ringLengthVal">15</span>s (max 30)</label>
+    <input type="range" id="ringLength" min="3" max="30" step="1" value="15">
+    <div class="row">
+      <button id="ringPreview" class="ghost" disabled>▶ Preview</button>
+      <button id="ringDownload" disabled>Download Ringtone (WAV)</button>
+    </div>
+    <p class="note">Only use audio you made yourself or have the rights to — do not upload copyrighted songs to ringtone sites.</p>
+  </section>
+
+  <section>
+    <h2>Your Privacy</h2>
+    <p class="how">All three tools run 100% in your browser using JavaScript. Your images and audio are never uploaded to any server, never stored, and disappear when you close this page.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Free tools by <a href="index.html">Md Rasel Mia</a> · Bangladesh · <a href="https://earlytoearning.blogspot.com/">Early To Earning Blog</a></p>
+</footer>
+
+<script>
+"use strict";
+function fmtSize(bytes){
+  if(bytes < 1024) return bytes + " B";
+  if(bytes < 1024*1024) return (bytes/1024).toFixed(1) + " KB";
+  return (bytes/(1024*1024)).toFixed(2) + " MB";
+}
+function downloadBlob(blob, name){
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); }, 500);
+}
+function loadImage(file, cb){
+  var img = new Image();
+  img.onload = function(){ cb(img); };
+  img.src = URL.createObjectURL(file);
+}
+
+/* ---------- 1. Wallpaper Cropper ---------- */
+var cropImg = null, cropOffX = 0.5, cropOffY = 0.5; // 0..1 focus point
+var cropCanvas = document.getElementById("cropCanvas");
+var cropCtx = cropCanvas.getContext("2d");
+function cropSourceRect(img, zoom){
+  // Largest 9:16 rect inside img, shrunk by zoom, centred on focus point.
+  var targetRatio = 9/16, w, h;
+  if(img.naturalWidth / img.naturalHeight > targetRatio){ h = img.naturalHeight; w = h * targetRatio; }
+  else { w = img.naturalWidth; h = w / targetRatio; }
+  w /= zoom; h /= zoom;
+  var x = Math.min(Math.max(cropOffX * img.naturalWidth - w/2, 0), img.naturalWidth - w);
+  var y = Math.min(Math.max(cropOffY * img.naturalHeight - h/2, 0), img.naturalHeight - h);
+  return {x:x, y:y, w:w, h:h};
+}
+function drawCropPreview(){
+  if(!cropImg) return;
+  var zoom = document.getElementById("cropZoom").value / 100;
+  var r = cropSourceRect(cropImg, zoom);
+  cropCtx.drawImage(cropImg, r.x, r.y, r.w, r.h, 0, 0, cropCanvas.width, cropCanvas.height);
+}
+document.getElementById("cropFile").addEventListener("change", function(e){
+  if(!e.target.files[0]) return;
+  loadImage(e.target.files[0], function(img){
+    cropImg = img; cropOffX = 0.5; cropOffY = 0.5;
+    document.getElementById("cropZoom").value = 100;
+    document.getElementById("cropDownload").disabled = false;
+    drawCropPreview();
+  });
+});
+document.getElementById("cropZoom").addEventListener("input", drawCropPreview);
+(function(){
+  var dragging = false, lastX = 0, lastY = 0;
+  cropCanvas.addEventListener("pointerdown", function(e){ dragging = true; lastX = e.clientX; lastY = e.clientY; cropCanvas.setPointerCapture(e.pointerId); });
+  cropCanvas.addEventListener("pointermove", function(e){
+    if(!dragging || !cropImg) return;
+    var rect = cropCanvas.getBoundingClientRect();
+    cropOffX = Math.min(1, Math.max(0, cropOffX - (e.clientX - lastX) / rect.width * 0.6));
+    cropOffY = Math.min(1, Math.max(0, cropOffY - (e.clientY - lastY) / rect.height * 0.6));
+    lastX = e.clientX; lastY = e.clientY;
+    drawCropPreview();
+  });
+  cropCanvas.addEventListener("pointerup", function(){ dragging = false; });
+})();
+document.getElementById("cropDownload").addEventListener("click", function(){
+  if(!cropImg) return;
+  var zoom = document.getElementById("cropZoom").value / 100;
+  var r = cropSourceRect(cropImg, zoom);
+  var out = document.createElement("canvas");
+  out.width = 1620; out.height = 2880;
+  out.getContext("2d").drawImage(cropImg, r.x, r.y, r.w, r.h, 0, 0, 1620, 2880);
+  out.toBlob(function(blob){ downloadBlob(blob, "wallpaper-1620x2880.jpg"); }, "image/jpeg", 0.92);
+});
+
+/* ---------- 2. Image Compressor ---------- */
+var compImg = null, compOriginalSize = 0, compBlob = null;
+function runCompress(){
+  if(!compImg) return;
+  var q = document.getElementById("compQuality").value / 100;
+  document.getElementById("compQualityVal").textContent = document.getElementById("compQuality").value;
+  var out = document.createElement("canvas");
+  out.width = compImg.naturalWidth; out.height = compImg.naturalHeight;
+  var ctx = out.getContext("2d");
+  ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, out.width, out.height);
+  ctx.drawImage(compImg, 0, 0);
+  out.toBlob(function(blob){
+    compBlob = blob;
+    document.getElementById("compAfter").textContent = fmtSize(blob.size);
+    var saved = compOriginalSize ? Math.round((1 - blob.size / compOriginalSize) * 100) : 0;
+    document.getElementById("compSaved").textContent = saved + "%";
+    document.getElementById("compDownload").disabled = false;
+  }, "image/jpeg", q);
+}
+document.getElementById("compFile").addEventListener("change", function(e){
+  var file = e.target.files[0];
+  if(!file) return;
+  compOriginalSize = file.size;
+  document.getElementById("compBefore").textContent = fmtSize(file.size);
+  loadImage(file, function(img){ compImg = img; runCompress(); });
+});
+document.getElementById("compQuality").addEventListener("input", runCompress);
+document.getElementById("compDownload").addEventListener("click", function(){
+  if(compBlob) downloadBlob(compBlob, "compressed.jpg");
+});
+
+/* ---------- 3. Ringtone Maker ---------- */
+var ringBuffer = null, audioCtx = null, previewSource = null;
+function ringParams(){
+  var start = parseFloat(document.getElementById("ringStart").value);
+  var length = parseFloat(document.getElementById("ringLength").value);
+  if(ringBuffer) length = Math.min(length, 30, ringBuffer.duration - start);
+  return {start:start, length:Math.max(length, 0.1)};
+}
+document.getElementById("ringFile").addEventListener("change", function(e){
+  var file = e.target.files[0];
+  if(!file) return;
+  if(!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  file.arrayBuffer().then(function(buf){
+    return audioCtx.decodeAudioData(buf);
+  }).then(function(decoded){
+    ringBuffer = decoded;
+    document.getElementById("ringDuration").textContent = decoded.duration.toFixed(1) + "s";
+    var startSlider = document.getElementById("ringStart");
+    startSlider.max = Math.max(0, decoded.duration - 3).toFixed(1);
+    startSlider.value = 0;
+    document.getElementById("ringStartVal").textContent = "0.0";
+    document.getElementById("ringPreview").disabled = false;
+    document.getElementById("ringDownload").disabled = false;
+  }).catch(function(){
+    document.getElementById("ringDuration").textContent = "Could not read this audio file";
+  });
+});
+document.getElementById("ringStart").addEventListener("input", function(e){
+  document.getElementById("ringStartVal").textContent = parseFloat(e.target.value).toFixed(1);
+});
+document.getElementById("ringLength").addEventListener("input", function(e){
+  document.getElementById("ringLengthVal").textContent = e.target.value;
+});
+document.getElementById("ringPreview").addEventListener("click", function(){
+  if(!ringBuffer) return;
+  if(previewSource){ try{ previewSource.stop(); }catch(err){} previewSource = null; this.textContent = "▶ Preview"; return; }
+  var p = ringParams();
+  previewSource = audioCtx.createBufferSource();
+  previewSource.buffer = ringBuffer;
+  previewSource.connect(audioCtx.destination);
+  var btn = this;
+  previewSource.onended = function(){ previewSource = null; btn.textContent = "▶ Preview"; };
+  previewSource.start(0, p.start, p.length);
+  this.textContent = "■ Stop";
+});
+function encodeWAV(buffer, start, length){
+  var rate = buffer.sampleRate;
+  var startSample = Math.floor(start * rate);
+  var frames = Math.min(Math.floor(length * rate), buffer.length - startSample);
+  var channels = Math.min(buffer.numberOfChannels, 2);
+  var bytesPerSample = 2, blockAlign = channels * bytesPerSample;
+  var dataSize = frames * blockAlign;
+  var ab = new ArrayBuffer(44 + dataSize);
+  var v = new DataView(ab);
+  function str(off, s){ for(var i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); }
+  str(0, "RIFF"); v.setUint32(4, 36 + dataSize, true); str(8, "WAVE");
+  str(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+  v.setUint16(22, channels, true); v.setUint32(24, rate, true);
+  v.setUint32(28, rate * blockAlign, true); v.setUint16(32, blockAlign, true);
+  v.setUint16(34, 16, true); str(36, "data"); v.setUint32(40, dataSize, true);
+  var channelData = [];
+  for(var c = 0; c < channels; c++) channelData.push(buffer.getChannelData(c));
+  var off = 44;
+  for(var i = 0; i < frames; i++){
+    for(var ch = 0; ch < channels; ch++){
+      var s = Math.max(-1, Math.min(1, channelData[ch][startSample + i]));
+      v.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+      off += 2;
+    }
+  }
+  return new Blob([ab], {type:"audio/wav"});
+}
+document.getElementById("ringDownload").addEventListener("click", function(){
+  if(!ringBuffer) return;
+  var p = ringParams();
+  downloadBlob(encodeWAV(ringBuffer, p.start, p.length), "ringtone.wav");
+});
+</script>
+</body>
+</html>
