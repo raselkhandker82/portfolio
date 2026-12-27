@@ -44,11 +44,11 @@
     },
     {
       keys: ["where", "location", "country", "from", "live", "based"],
-      text: "I'm Md Rasel Mia, a graphic designer and blogger based in Lalmonirhat, Bangladesh. I work with clients online, wherever they are."
+      text: "I'm Md Rasel Mia, a graphic designer and blogger based in Bangladesh. I work with clients online, wherever they are."
     },
     {
       keys: ["who", "about", "rasel", "yourself", "name"],
-      text: "I'm Md Rasel Mia — graphic designer and blogger from Lalmonirhat, Bangladesh. I create social media designs, thumbnails and logos, and I write about earning online on my blog " +
+      text: "I'm Md Rasel Mia — graphic designer and blogger from Bangladesh. I create social media designs, thumbnails and logos, and I write about earning online on my blog " +
         link(LINKS.blog, "Early To Earning") + "."
     },
     {
