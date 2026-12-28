@@ -13,7 +13,12 @@
     dribbble: "https://dribbble.com/raselkhandker82",
     behance: "https://www.behance.net/mdraselmia83",
     blog: "https://earlytoearning.blogspot.com/",
-    hadith: "https://www.facebook.com/chotohadisboroshikkha"
+    hadith: "https://www.facebook.com/chotohadisboroshikkha",
+    upwork: "https://www.upwork.com/freelancers/~011e781b7bbe9e001c",
+    heylink: "https://heylink.me/raselkhandker82",
+    premium: "https://premium.chat/raselkhandker82",
+    googlesite: "https://sites.google.com/view/earlytoearning82/home",
+    zedge: "https://www.zedge.net/profiles/cfbe6092-b742-4356-9706-abe7d33491d1"
   };
 
   function link(url, text) {
@@ -33,7 +38,7 @@
     },
     {
       keys: ["hire", "order", "buy", "book", "start", "project", "gig"],
-      text: "Great, I'd love to work with you! You can hire me on " + link(LINKS.contra, "Contra") + ", " +
+      text: "Great, I'd love to work with you! You can hire me on " + link(LINKS.upwork, "Upwork") + ", " + link(LINKS.contra, "Contra") + ", " +
         link(LINKS.guru, "Guru") + " or " + link(LINKS.kwork, "Kwork") +
         ", or simply email me at " + link("mailto:" + EMAIL, EMAIL) + " with your project details."
     },
