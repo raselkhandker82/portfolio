@@ -1,0 +1,18 @@
+{
+  "name": "Md Rasel Mia Wallpapers",
+  "short_name": "Wallpapers",
+  "description": "Free wallpapers and ringtones by Md Rasel Mia",
+  "start_url": "app.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e1a",
+  "theme_color": "#0b0e1a",
+  "icons": [
+    {
+      "src": "profile.jpg",
+      "sizes": "995x1280",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
