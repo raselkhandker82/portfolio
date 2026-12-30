@@ -1,7 +1,7 @@
 {
-  "name": "Md Rasel Mia Wallpapers",
-  "short_name": "Wallpapers",
-  "description": "Free wallpapers, live wallpapers and ringtones by Md Rasel Mia",
+  "name": "ZedTone",
+  "short_name": "ZedTone",
+  "description": "ZedTone — free wallpapers, live wallpapers and ringtones by Md Rasel Mia",
   "start_url": "app.html",
   "scope": "./",
   "display": "standalone",
