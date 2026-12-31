@@ -271,3 +271,78 @@ nav.bottom a.on{color:#fff;background:linear-gradient(135deg,var(--violet2),var(
 .cat-folder span{color:var(--muted);font-size:12.5px;font-weight:600}
 .cat-folder.zedge-folder{background:linear-gradient(145deg,rgba(167,139,250,.35),var(--card))}
 @media(max-width:560px){.folders{grid-template-columns:repeat(2,1fr);gap:12px}.folder{padding:17px;border-radius:24px}.folder-art{width:84px;height:64px}.folder-icon{font-size:28px}.folder b{font-size:17px}}
+
+/* ===== Mobile-friendly pass (2026-12-31) ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:hidden;max-width:100%}
+body{min-height:100dvh;padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+img,video{max-width:100%}
+a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.chip{min-height:44px}
+.acts a{min-height:46px;display:flex;align-items:center;justify-content:center}
+.fav{width:44px;height:44px}
+.tone a.get{min-height:46px;display:inline-flex;align-items:center}
+.search input{min-height:54px}
+.card{content-visibility:auto;contain-intrinsic-size:auto 340px}
+@media(max-width:640px){
+  body{background-attachment:scroll}
+  main{padding:0 14px}
+  header{top:calc(8px + env(safe-area-inset-top));padding:0 10px;margin-top:8px}
+  .hbar{flex-wrap:nowrap;gap:8px;padding:9px 11px;border-radius:20px}
+  .logo{gap:8px;min-width:0}
+  .logo-mark{width:40px;height:40px;border-radius:12px;font-size:19px}
+  h1{font-size:19px;white-space:nowrap}
+  .sub{font-size:9.5px;letter-spacing:.18em}
+  #themeBtn{width:44px;height:44px}
+  .zbtn{padding:0 13px;min-height:44px;font-size:13px;white-space:nowrap}
+  .folder-hero{padding:26px 2px 4px}
+  .folder-hero h2{font-size:38px;margin:13px 0 9px}
+  .folder-hero p{font-size:15.5px}
+  .page-hero{padding:24px 2px 4px}
+  .page-hero h2{font-size:34px}
+  .page-hero p{font-size:15px}
+  .feat-chips{gap:6px;margin-top:16px}
+  .feat-chips span{padding:7px 11px;font-size:12.5px}
+  .folders{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;padding-top:20px}
+  .folder{padding:15px 13px;border-radius:23px;min-height:172px}
+  .folder-art{width:76px;height:57px;margin-bottom:14px}
+  .folder-icon{font-size:26px;inset:13px 0 0}
+  .folder b{font-size:16.5px;line-height:1.2}
+  .folder-sub{font-size:12px}
+  .folder-go{font-size:13px;margin-top:10px}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .cat-folder{padding:15px 13px;border-radius:20px;min-height:118px}
+  .cat-folder .ic{width:46px;height:46px;font-size:23px}
+  .cat-folder b{font-size:14.5px;line-height:1.25}
+  section h2{font-size:23px;margin:18px 0 13px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .card{border-radius:21px}
+  .card .b{padding:11px}
+  .card h3{font-size:13.5px;overflow-wrap:anywhere}
+  .acts{gap:6px}
+  .acts a{font-size:12px;padding:8px 2px;border-radius:12px}
+  .chips{margin:0 -14px;padding:14px 14px 16px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+  .chip{scroll-snap-align:start;padding:9px 15px}
+  .tone{padding:12px;border-radius:19px}
+  .tone .play{width:52px;height:52px}
+  .tone .name{font-size:14.5px;min-width:0;overflow-wrap:anywhere}
+  .tone a.get{padding:9px 11px;font-size:12.5px}
+  nav.bottom{width:calc(100% - 16px);bottom:calc(8px + env(safe-area-inset-bottom));padding:6px}
+  nav.bottom a{font-size:9.5px;letter-spacing:-.02em;padding:6px 1px;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  nav.bottom a .ic{font-size:19px}
+  footer{padding:26px 8px 8px;font-size:13px}
+  #modal{padding:calc(14px + env(safe-area-inset-top)) 14px calc(14px + env(safe-area-inset-bottom))}
+  #modal img{max-height:62dvh;border-radius:22px}
+  .close{top:calc(12px + env(safe-area-inset-top));right:14px}
+  /* lighter glass on phones = smoother scrolling */
+  .card,.folder,.cat-folder,.tone,.tile{backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+}
+@media(max-width:380px){
+  .zbtn{font-size:12px;padding:0 10px}
+  h1{font-size:17.5px}
+  .folder-hero h2{font-size:34px}
+  .folder{min-height:162px;padding:13px 11px}
+  .folder-art{width:66px;height:50px}
+  .folder b{font-size:15.5px}
+  nav.bottom a{font-size:9px}
+}
