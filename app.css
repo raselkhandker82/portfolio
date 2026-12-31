@@ -346,3 +346,30 @@ a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   .folder b{font-size:15.5px}
   nav.bottom a{font-size:9px}
 }
+
+/* ===== Bigger main folders (2026-12-31) — Wallpapers/Ringtones/Live/Favorites only;
+   category folders below stay smaller ===== */
+.folders{gap:20px;padding-top:28px}
+.folder{padding:30px;border-radius:32px;min-height:262px}
+.folder-art{width:140px;height:104px;margin-bottom:22px;border-radius:10px 22px 22px 22px}
+.folder-tab{width:58px;height:20px;top:-13px}
+.folder-icon{font-size:46px;inset:24px 0 0}
+.folder b{font-size:29px;line-height:1.15;margin-bottom:6px}
+.folder-sub{font-size:15.5px}
+.folder-go{font-size:16px;margin-top:18px}
+@media(max-width:640px){
+  .folders{gap:12px;padding-top:22px}
+  .folder{padding:19px 15px;border-radius:26px;min-height:220px}
+  .folder-art{width:100px;height:75px;margin-bottom:17px}
+  .folder-tab{width:44px;height:16px;top:-11px}
+  .folder-icon{font-size:35px;inset:18px 0 0}
+  .folder b{font-size:21px;line-height:1.18}
+  .folder-sub{font-size:13px}
+  .folder-go{font-size:14.5px;margin-top:13px}
+}
+@media(max-width:380px){
+  .folder{padding:16px 13px;min-height:206px}
+  .folder-art{width:88px;height:66px}
+  .folder-icon{font-size:31px}
+  .folder b{font-size:19.5px}
+}
