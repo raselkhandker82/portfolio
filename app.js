@@ -25,15 +25,10 @@ function playTone(i,btn){
 }
 function openM(i){const w=W[i];const m=document.getElementById("modal");document.getElementById("mimg").src=w.src;document.getElementById("mimg").alt=w.t;document.getElementById("mtitleText").textContent=w.t;const d=document.getElementById("mdl");d.href=w.src;d.download=w.t.replace(/[^a-z0-9]+/gi,"-")+".jpg";m.classList.add("open")}
 function closeM(){document.getElementById("modal").classList.remove("open")}
-let cat="All",query="";
+let cat=new URLSearchParams(location.search).get("cat")||"All",query="";
 const q=document.getElementById("q");if(q)q.addEventListener("input",e=>{query=e.target.value.trim().toLowerCase();render()});
 function render(){
- if(page==="home"){
-  document.getElementById("featured").innerHTML=W.slice(0,6).map(card).join("");
-  const hp=[["heroPhone1",W[1]],["heroPhone2",W[0]],["heroPhone3",W[2]]];hp.forEach(([id,w])=>{const el=document.getElementById(id);if(el&&w){el.src=w.src;el.alt=w.t}});
-  document.getElementById("homeLive").innerHTML=L.slice(0,2).map(liveCard).join("");
-  document.getElementById("homeTones").innerHTML=T.slice(0,3).map((t,i)=>toneRow(t,i)).join("");
- }
+ if(page==="home"){/* folders only — no wallpaper images on first page */}
  if(page==="wallpapers"){
   const cats=["All",...new Set(W.map(w=>w.c))];
   document.getElementById("chips").innerHTML=cats.map(c=>`<button class="chip ${c===cat?"on":""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
