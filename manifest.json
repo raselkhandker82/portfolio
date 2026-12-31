@@ -1,12 +1,12 @@
 {
   "name": "ZedTone",
   "short_name": "ZedTone",
-  "description": "ZedTone — free wallpapers, live wallpapers and ringtones by Md Rasel Mia",
+  "description": "ZedTone \u2014 free wallpapers, live wallpapers and ringtones by Md Rasel Mia",
   "start_url": "app.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b0e1a",
-  "theme_color": "#0b0e1a",
+  "background_color": "#efeaff",
+  "theme_color": "#7c5cff",
   "icons": [
     {
       "src": "app-icon-192.png",
