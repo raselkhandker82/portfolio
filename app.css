@@ -373,3 +373,22 @@ a,button,input{-webkit-tap-highlight-color:transparent;touch-action:manipulation
   .folder-icon{font-size:31px}
   .folder b{font-size:19.5px}
 }
+
+/* ===== Category folders slightly bigger (2026-12-31) — still smaller than main folders ===== */
+.cat-grid{gap:14px}
+.cat-folder{padding:21px;border-radius:24px}
+.cat-folder .ic{width:58px;height:58px;border-radius:18px;font-size:28px;margin-bottom:13px}
+.cat-folder b{font-size:17px;margin-bottom:3px}
+.cat-folder span{font-size:13.5px}
+@media(max-width:640px){
+  .cat-grid{gap:12px}
+  .cat-folder{padding:17px 15px;border-radius:22px;min-height:134px}
+  .cat-folder .ic{width:52px;height:52px;font-size:26px;margin-bottom:12px}
+  .cat-folder b{font-size:16px;line-height:1.25}
+  .cat-folder span{font-size:13px}
+}
+@media(max-width:380px){
+  .cat-folder{padding:15px 13px;min-height:126px}
+  .cat-folder .ic{width:48px;height:48px;font-size:24px}
+  .cat-folder b{font-size:15.5px}
+}
