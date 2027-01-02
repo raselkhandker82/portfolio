@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Sample design boards: nakshi lotus, river boat, rickshaw wheel and jamdani pattern">
+<rect width="600" height="337" fill="#7a1f3d"/>
+<rect x="600" width="600" height="337" fill="#0b4f45"/>
+<rect y="337" width="600" height="338" fill="#b33a2b"/>
+<rect x="600" y="337" width="600" height="338" fill="#1d4e79"/>
+<g fill="#f2c14e">
+<ellipse cx="300" cy="150" rx="55" ry="110"/>
+<ellipse cx="215" cy="175" rx="50" ry="100" transform="rotate(-35 215 175)" opacity=".75"/>
+<ellipse cx="385" cy="175" rx="50" ry="100" transform="rotate(35 385 175)" opacity=".75"/>
+<circle cx="300" cy="70" r="34"/>
+<path d="M90 285 Q300 235 510 285" stroke="#f2c14e" stroke-width="12" fill="none"/>
+<circle cx="1050" cy="80" r="48"/>
+<path d="M700 245 L1100 245 L1030 300 L760 300 Z"/>
+<path d="M650 315 Q800 285 950 315 T1150 315" stroke="#f2c14e" stroke-width="10" fill="none"/>
+</g>
+<path d="M900 245 L900 95 L1010 245 Z" fill="#eef3f0"/>
+<g stroke="#f2c14e" stroke-width="16" fill="none">
+<circle cx="300" cy="506" r="125"/>
+<circle cx="300" cy="506" r="42" fill="#f2c14e"/>
+<path d="M300 381 V631 M175 506 H425 M212 418 L388 594 M388 418 L212 594"/>
+</g>
+<g fill="none" stroke="#9fd3e8" stroke-width="9">
+<path d="M700 390 L760 450 L700 510 L640 450 Z M850 390 L910 450 L850 510 L790 450 Z M1000 390 L1060 450 L1000 510 L940 450 Z M775 510 L835 570 L775 630 L715 570 Z M925 510 L985 570 L925 630 L865 570 Z"/>
+</g>
+<g fill="#9fd3e8"><circle cx="700" cy="450" r="12"/><circle cx="850" cy="450" r="12"/><circle cx="1000" cy="450" r="12"/><circle cx="775" cy="570" r="12"/><circle cx="925" cy="570" r="12"/></g>
+</svg>
